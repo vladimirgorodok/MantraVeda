@@ -1,0 +1,223 @@
+{
+  "mantras": [
+    {
+      "title_ru": "Асато ма сат гамайя",
+      "title_sanskrit": "असतो मा सद्गमय",
+      "title_translit": "Asato Ma Sad Gamaya",
+      "full_text_sanskrit": "असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मा अमृतं गमय। ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "full_text_translit": "Om asato ma sad gamaya, tamaso ma jyotir gamaya, mrityor ma amritam gamaya, om shanti shanti shanti",
+      "full_text_ru": "Ом асато ма сат гамайя, тамасо ма джьотир гамайя, мритьор ма амритам гамайя, ом шанти шанти шанти",
+      "translation": "От нереального веди меня к реальному, от тьмы веди меня к свету, от смерти веди меня к бессмертию. Ом, мир, мир, мир.",
+      "origin": "Брихадараньяка-упанишада 1.3.28. Точная датировка текста дискуссионна.",
+      "usage_cases": "Начало медитации, утренняя практика, осмысление перемен",
+      "image_prompt": "Ethereal indigo and gold sacred lotus, subtle mandala, spiritual light",
+      "created_at": "2026-10-21T19:52:04.682Z",
+      "updated_at": "2026-10-21T19:54:39.349Z",
+      "status": "Опубликовано",
+      "user_favorites": [
+        {
+          "id": "rec7PNKloWv12zfzwtY",
+          "title": "967c188e-c35a-4483-aeab-64d8e58b51a5"
+        }
+      ],
+      "mantra_categories": [
+        {
+          "id": "rec7MzTuHk3hRvuvW47",
+          "title": "54cbd0b8-bf4c-4cf1-b567-c38f49f340e6"
+        },
+        {
+          "id": "recoc4z15zej1Bzvqtl",
+          "title": "daa70d81-4ad4-4e65-aeaf-15f1ee467f32"
+        },
+        {
+          "id": "recNPtb8AUScsBD1hNS",
+          "title": "01886cf6-43a5-4441-a629-57eea909ae2b"
+        }
+      ],
+      "__id": "receAZnb6x5WboFBSTq",
+      "id": "receAZnb6x5WboFBSTq",
+      "categories": [
+        "recgZurXdevUqx3PrNf",
+        "rec1hYxphVAba2lZE9o",
+        "recm2fWwzC0H71A0Fi0"
+      ],
+      "image": "",
+      "audioSrc": "",
+      "editable": false
+    },
+    {
+      "title_ru": "Ом мани падме хум",
+      "title_sanskrit": "ॐ मणिपद्मे हूँ",
+      "title_translit": "Om Mani Padme Hum",
+      "full_text_sanskrit": "ॐ मणिपद्मे हूँ",
+      "full_text_translit": "Om Mani Padme Hum",
+      "full_text_ru": "Ом мани падме хум",
+      "translation": "Мантра сострадания Авалокитешвары. Популярное толкование: драгоценность в лотосе; значение многослойно и зависит от традиции.",
+      "origin": "Буддийская традиция, связанная с Авалокитешварой; это буддийская, а не ведическая мантра.",
+      "usage_cases": "Медитация на сострадание, развитие эмпатии, успокоение ума",
+      "image_prompt": "Serene glowing lotus, blue and white, peaceful light",
+      "created_at": "2026-10-21T19:52:04.682Z",
+      "updated_at": "2026-10-21T19:54:39.349Z",
+      "status": "Опубликовано",
+      "mantra_categories": [
+        {
+          "id": "recaATdLyo5z13QyYdW",
+          "title": "c29a868d-2c8a-4679-bec9-c17170fa1d1b"
+        },
+        {
+          "id": "recCG1ocUY5QRwnoPb2",
+          "title": "62ae6cb9-ede8-4a46-bfad-66b7cee8f374"
+        },
+        {
+          "id": "recxLXn9QiTtKUmWEp7",
+          "title": "5300a47b-4c2c-4c2f-a1ea-4c2845bf4e32"
+        }
+      ],
+      "__id": "recb27MduiqMY1wIpfJ",
+      "id": "recb27MduiqMY1wIpfJ",
+      "categories": [
+        "recgZurXdevUqx3PrNf",
+        "reciSTWG2JuY4zep8Uw",
+        "reciIVq5E4uhELLRqUN"
+      ],
+      "image": "",
+      "audioSrc": "",
+      "editable": false
+    },
+    {
+      "title_ru": "Мантра Махалакшми",
+      "id": "rec1KPC1M5ztuIpIsus",
+      "title_sanskrit": "ॐ श्रीं महालक्ष्म्यै नमः",
+      "title_translit": "Oṃ śrīṃ mahālakṣmyai namaḥ",
+      "full_text_sanskrit": "ॐ श्रीं महालक्ष्म्यै नमः।",
+      "full_text_translit": "Oṃ śrīṃ mahālakṣmyai namaḥ.",
+      "translation": "Почтение Махалакшми. «Ом» и «шрим» — сакральные слоги, оставленные без перевода.",
+      "origin": "Индуистская традиция почитания Лакшми — богини благополучия и процветания.",
+      "created_at": "2026-10-22T22:12:33.903Z",
+      "updated_at": "2026-10-22T22:12:33.903Z",
+      "status": "На модерации",
+      "owner_id": "374c498d-d413-48bc-a113-4dd2e4ce2281",
+      "__id": "rec1KPC1M5ztuIpIsus",
+      "categories": [],
+      "image": "",
+      "audioSrc": "",
+      "editable": false
+    },
+    {
+      "title_ru": "Мантра Ганапати",
+      "id": "recrxojPQlrrlLQCVpG",
+      "title_sanskrit": "ॐ गं गणपतये नमः",
+      "title_translit": "Oṃ gaṃ gaṇapataye namaḥ",
+      "full_text_sanskrit": "ॐ गं गणपतये नमः।",
+      "full_text_translit": "Oṃ gaṃ gaṇapataye namaḥ.",
+      "translation": "Почтение Ганапати. «Ом» и «гам» — сакральные слоги, оставленные без перевода.",
+      "origin": "Индуистская традиция почитания Ганеши, также называемого Ганапати.",
+      "created_at": "2026-10-22T22:12:45.713Z",
+      "updated_at": "2026-10-22T22:12:45.713Z",
+      "status": "На модерации",
+      "owner_id": "374c498d-d413-48bc-a113-4dd2e4ce2281",
+      "__id": "recrxojPQlrrlLQCVpG",
+      "categories": [],
+      "image": "",
+      "audioSrc": "",
+      "editable": false
+    },
+    {
+      "title_ru": "Махамритьюнджая-мантра",
+      "id": "rec0t9gsYOc0NxyiJ1j",
+      "title_sanskrit": "महामृत्युञ्जय मन्त्र",
+      "title_translit": "Mahāmṛtyuñjaya mantra",
+      "full_text_sanskrit": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात्॥",
+      "full_text_translit": "Oṃ tryambakaṃ yajāmahe sugandhiṃ puṣṭivardhanam. Urvārukam iva bandhanān mṛtyor mukṣīya mā 'mṛtāt.",
+      "translation": "Мы почитаем Трёхокого, благоухающего, умножающего благоденствие. Как зрелый плод освобождается от стебля, да освобожусь я от смерти, но не от бессмертия.",
+      "origin": "Основной стих — «Ригведа», 7.59.12. «Ом» добавляется в распространённой практике рецитации.",
+      "audio_url": "https://archive.org/download/mahamrityunjaya/Ravi_Shankar_%D0%BC%D0%B0%D0%BD%D1%82%D1%80%D0%B0_%D0%BF%D0%BE%D0%B1%D0%B5%D0%B6%D0%B4%D0%B0%D1%8E%D1%89%D0%B0%D1%8F_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%BC%D0%B0%D1%85%D0%B0_%D0%BC%D1%80%D0%B8%D1%82%D1%8C%D1%8E%D0%BD%D0%B4%D0%B6%D0%B0%D1%8F_%D0%BC%D0%B0%D0%BD%D1%82%D1%80%D0%B0.mp3",
+      "created_at": "2026-10-22T22:36:02.681Z",
+      "updated_at": "2026-10-22T22:38:09.260Z",
+      "status": "На модерации",
+      "owner_id": "374c498d-d413-48bc-a113-4dd2e4ce2281",
+      "__id": "rec0t9gsYOc0NxyiJ1j",
+      "categories": [],
+      "image": "",
+      "audioSrc": "https://archive.org/download/mahamrityunjaya/Ravi_Shankar_%D0%BC%D0%B0%D0%BD%D1%82%D1%80%D0%B0_%D0%BF%D0%BE%D0%B1%D0%B5%D0%B6%D0%B4%D0%B0%D1%8E%D1%89%D0%B0%D1%8F_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%BC%D0%B0%D1%85%D0%B0_%D0%BC%D1%80%D0%B8%D1%82%D1%8C%D1%8E%D0%BD%D0%B4%D0%B6%D0%B0%D1%8F_%D0%BC%D0%B0%D0%BD%D1%82%D1%80%D0%B0.mp3",
+      "editable": false
+    },
+    {
+      "title_ru": "Ом намо бхагавате васудевая",
+      "id": "recHlanz8sIKow5T5zu",
+      "title_sanskrit": "ॐ नमो भगवते वासुदेवाय",
+      "title_translit": "Oṃ namo bhagavate vāsudevāya",
+      "full_text_sanskrit": "ॐ नमो भगवते वासुदेवाय",
+      "full_text_translit": "Oṃ namo bhagavate vāsudevāya",
+      "translation": "Ом. Поклонение Господу Васудеве.",
+      "origin": "Вайшнавская традиция индуизма.",
+      "created_at": "2026-11-06T18:57:04.697Z",
+      "updated_at": "2026-11-06T18:57:04.697Z",
+      "status": "На модерации",
+      "owner_id": "18303487-35f1-4079-9830-20d960658ff7",
+      "__id": "recHlanz8sIKow5T5zu",
+      "categories": [],
+      "image": "",
+      "audioSrc": "",
+      "editable": false
+    }
+  ],
+  "categories": [
+    {
+      "name_ru": "Медитация",
+      "icon": "Flower2",
+      "color": "#9B59B6",
+      "sort_order": 1,
+      "__id": "recgZurXdevUqx3PrNf",
+      "id": "recgZurXdevUqx3PrNf"
+    },
+    {
+      "name_ru": "Утренняя практика",
+      "icon": "Sunrise",
+      "color": "#D4AF37",
+      "sort_order": 2,
+      "__id": "rec1hYxphVAba2lZE9o",
+      "id": "rec1hYxphVAba2lZE9o"
+    },
+    {
+      "name_ru": "Преодоление страха",
+      "icon": "Shield",
+      "color": "#7569C8",
+      "sort_order": 3,
+      "__id": "recm2fWwzC0H71A0Fi0",
+      "id": "recm2fWwzC0H71A0Fi0"
+    },
+    {
+      "name_ru": "Новые начинания",
+      "icon": "Sprout",
+      "color": "#79AA96",
+      "sort_order": 4,
+      "__id": "rec6hJb3W5EiUv4wdPu",
+      "id": "rec6hJb3W5EiUv4wdPu"
+    },
+    {
+      "name_ru": "Сострадание",
+      "icon": "Heart",
+      "color": "#CA8EAA",
+      "sort_order": 5,
+      "__id": "reciSTWG2JuY4zep8Uw",
+      "id": "reciSTWG2JuY4zep8Uw"
+    },
+    {
+      "name_ru": "Защита",
+      "icon": "ShieldCheck",
+      "color": "#657BCC",
+      "sort_order": 6,
+      "__id": "recwqXey4NoPMgs9e83",
+      "id": "recwqXey4NoPMgs9e83"
+    },
+    {
+      "name_ru": "Успокоение ума",
+      "icon": "Waves",
+      "color": "#78AABE",
+      "sort_order": 7,
+      "__id": "reciIVq5E4uhELLRqUN",
+      "id": "reciIVq5E4uhELLRqUN"
+    }
+  ]
+}
