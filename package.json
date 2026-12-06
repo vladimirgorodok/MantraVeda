@@ -6,7 +6,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "android": "bash android/build-apk.sh \"MantraVeda\" ru.mantraveda.app \"#2D1B69\""
+    "android": "bash android/build-apk.sh \"MantraVeda\" ru.mantraveda.app \"#2D1B69\" lumen-mantraveda"
   },
   "dependencies": {
     "@hookform/resolvers": "3.10.0",
