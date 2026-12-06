@@ -59,9 +59,9 @@ jobs:
 
       - name: Android icons
         run: |
-          if [ -f android/make_icons.py ] && [ -f assets/icon.png ]; then
+          if [ -f android/make_graphics.py ] && [ -f assets/icon.png ]; then
             pip install pillow >/dev/null 2>&1 || true
-            python3 android/make_icons.py cap-android/android/app/src/main/res assets "#2D1B69" || true
+            python3 android/make_graphics.py cap-android/android/app/src/main/res assets "#2D1B69" "MantraVeda" || true
           fi
 
       - name: Deep link
